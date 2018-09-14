@@ -21,7 +21,7 @@ This is a flag that disables the Game Maker: Studio debugger. If you disable it,
 Doesn't seem to actually be a duplicate of GEN8.Info. Unknown for now.
 
 ### SPRT.Unknown
-These are collision masks. The first uint32 is the count, then a stream of standard 1 bit-per-pixel bitmaps follows (i.e. width rounded up to fill full byte). After the images are done, everything is padded with zeroes so that the next entry starts aligned to a 4-byte boundary.
+These are collision masks. The first uint32 is the count, then a stream of standard 1 bit-per-pixel bitmaps follows (i.e. width rounded up to fill full byte). After all of the images are done, everything is padded with zeroes so that the next entry starts aligned to a 4-byte boundary.
 
 I did not find any relationship between the collision masks and the SPRT.SepMasks field.
 
@@ -196,6 +196,7 @@ public class UndertaleVariable
     UndertaleString Name;
     InstanceType InstanceType; // (int32)
     int Unknown; // some kind of 'parent object' identifier? either 0 or increasing numbers, with the exception of a couple -10
+    uint Occurrences;
     Ptr<UndertaleInstruction> FirstAddress; // this is a pointer to the instruction, NOT the reference object after it, and the offsets later follow this rule too
 }
 ```
