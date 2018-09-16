@@ -114,6 +114,8 @@ At the end of the old room entry (but before the lists) there is a pointer to th
 
         public class LayerAssetsData
         {
+            Ptr<UndertalePointerList<UnknownItem1>> List1;
+            Ptr<UndertalePointerList<UnknownItem2>> List2;
             UndertalePointerList<UnknownItem1> List1;
             UndertalePointerList<UnknownItem2> List2;
             
