@@ -6,6 +6,10 @@ This document describes the changes to the data format of Game Maker: Studio 2 c
 
 This is a new chunk, but I've never seen it actually used and I have no idea what it could be used for
 
+### GLOB
+
+Apparently the switch version of Undertale started using the GLOB chunk. Format unknown as I don't have access to the data files. See https://github.com/krzys-h/UndertaleModTool/issues/2
+
 ### TXTR
 
 There is one new value prepended before every entry. The value I observed is 1. Everything else is exactly like it used to be. Perhaps it's now a list and 1 is the count or something?
