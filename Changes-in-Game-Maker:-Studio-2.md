@@ -8,7 +8,8 @@ This is a new chunk, but I've never seen it actually used and I have no idea wha
 
 ### GLOB
 
-Apparently the switch version of Undertale started using the GLOB chunk. Format unknown as I don't have access to the data files. See https://github.com/krzys-h/UndertaleModTool/issues/2
+This chunk exists in GMS1.4 too, but we never saw it used. See https://github.com/krzys-h/UndertaleModTool/issues/2 for discussion on this.
+The chunk appears to be literally a (length-prefixed) list of integers that look like IDs of some sort. No idea what they mean though.
 
 ### TXTR
 
