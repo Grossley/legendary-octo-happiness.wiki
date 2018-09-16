@@ -395,6 +395,10 @@ public class UndertaleDebugInfo
     uint Count;
     DebugInfoPair Data[Count/2]; // Note the /2 here!
 }
+
+public class UndertaleDebugChunkDBGI : UndertaleListChunk<UndertaleDebugInfo>
+{
+}
 ```
 
 ### INST
