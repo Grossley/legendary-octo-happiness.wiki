@@ -119,7 +119,7 @@ At the end of the old room entry (but before the lists) there is a pointer to th
             UndertalePointerList<Tile> LegacyTiles;
             UndertalePointerList<SpriteEntry> Sprites;
             
-            // Tile matches standard UndertaleRoom.Tile
+            // Tile matches standard UndertaleRoom.Tile, but the BackgroundDefinition ID goes to SPRT instead of BGND
 
             public class SpriteEntry
             {
