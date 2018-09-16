@@ -108,32 +108,29 @@ At the end of the old room entry (but before the lists) there is a pointer to th
             uint Unknown13; // 0
             int Unknown14; // -1
             uint Unknown15; // 0
-            uint Unknown16; // 0x41700000
+            float AnimationSpeed; // 15.0
             uint Unknown17; // 0
         }
 
         public class LayerAssetsData
         {
-            Ptr<UndertalePointerList<UnknownItem1>> List1;
-            Ptr<UndertalePointerList<UnknownItem2>> List2;
-            UndertalePointerList<UnknownItem1> List1;
-            UndertalePointerList<UnknownItem2> List2;
+            Ptr<UndertalePointerList<Tile>> LegacyTiles;
+            Ptr<UndertalePointerList<SpriteEntry>> Sprites;
+            UndertalePointerList<Tile> LegacyTiles;
+            UndertalePointerList<SpriteEntry> Sprites;
             
-            public class UnknownItem1
-            {
-                // not yet seen, unknown
-            }
-            
-            public class UnknownItem2
+            // Tile matches standard UndertaleRoom.Tile
+
+            public class SpriteEntry
             {
                 UndertaleString Name;
                 uint Unknown1; // 3
                 uint Unknown2; // 0x1a0 / 0x360 / 0x3c0 / 0x5c0
                 uint Unknown3; // 0x280 / 0x380 / 0x600 / 0x6c0
-                uint Unknown4; // 0x3f800000
-                uint Unknown5; // 0x3f800000
+                float ScaleX; // 1.0
+                float ScaleY; // 1.0
                 int Unknown6; // -1
-                uint Unknown7; // 0x41700000
+                float AnimationSpeed; // 15.0
                 uint Unknown8; // 0
                 uint Unknown9; // 0
                 uint Unknown10; // 0
