@@ -133,3 +133,6 @@ At the end of the old room entry (but before the lists) there is a pointer to th
             }
         }
 ```
+
+### OBJT.Events
+There are two new event types (for a total of 15 now). 13 is unknown, 14 is apparently named PreCreate and doesn't seem to have subtypes. It's used in literally every GM:S2 sample.
