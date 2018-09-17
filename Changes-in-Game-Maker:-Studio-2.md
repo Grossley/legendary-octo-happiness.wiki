@@ -4,7 +4,7 @@ This document describes the changes to the data format of Game Maker: Studio 2 c
 
 ### EMBI
 
-This is a new chunk, but I've never seen it actually used and I have no idea what it could be used for
+This is a new chunk. Doesn't seem to be commonly used, see https://github.com/krzys-h/UndertaleModTool/issues/4#issuecomment-421844420 for guesses on the format
 
 ### GLOB
 
