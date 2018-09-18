@@ -61,8 +61,7 @@ There is some more data inserted after OriginY and before the list of textures s
                 reader.ReadInt32(); // -1
                 reader.ReadUInt32(); // 1
                 reader.ReadUInt32(); // 0
-                reader.ReadUInt16(); // 0
-                reader.ReadUInt16(); // 0x4170, seems like a pointer but it points in the middle of data for some other structure so I guess not
+                reader.ReadSingle(); // 15.0 = animation speed?
                 reader.ReadUInt32(); // 0
             }
 // ... before Textures
