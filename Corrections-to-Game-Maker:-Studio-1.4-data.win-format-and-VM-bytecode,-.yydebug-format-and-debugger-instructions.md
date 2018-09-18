@@ -17,6 +17,9 @@ This is a flag that disables the Game Maker: Studio debugger. If you disable it,
 ### GEN8.SteamAppID
 ... configured here! This is not the SteamID, I couldn't find the actual SteamID anywhere.
 
+### GEN8.PaddingNumbers
+This is actually a list of rooms. Seems to be used to control the order of the rooms, as without it `room_prev` and `room_next` GML functions start to misbehave and `room_goto` works fine.
+
 ### OPTN.Info
 Doesn't seem to actually be a duplicate of GEN8.Info. Unknown for now.
 
@@ -251,9 +254,6 @@ The last piece of the puzzle to fully recreating byte-for-byte data.win from dec
 
 Most of these can probably be refactored into some more generic rules...
 
-Also, note that the padding seems to have changed in never versions of GM:S, I got a lot of padding warnings when trying to read new files (maybe it changed to 16-byte boundaries instead of 4-byte?)
-
-* GEN8: the numbers are probably padding too...
 * SPRT: as mentioned before, the masks are padded so that they end on 4-byte boundary
 * FONT: i don't get it but it's
 ```csharp
@@ -265,6 +265,9 @@ Also, note that the padding seems to have changed in never versions of GM:S, I g
 * STRG: padded to end on 128-byte boundary (or TXTR padded to start on 128-byte?)
 * TXTR: texture blobs are padded to always start on 128-byte boundaries
 * AUDO: every entry (except the last one!) is padded to end on 4-byte boundaries
+
+For GMS versions >= 2.x and >= 1.9999 there is one additional rule:
+* Every chunk has to start on a 16-byte boundary. Padding is added to the length of previous chunk.
 
 ```
 $ md5sum data.win newdata.win
