@@ -11,6 +11,18 @@ This is a new chunk. Doesn't seem to be commonly used, see https://github.com/kr
 This chunk exists in GMS1.4 too, but we never saw it used. See https://github.com/krzys-h/UndertaleModTool/issues/2 for discussion on this.
 The chunk appears to be a (length-prefixed) list of IDs of Code objects. No idea what it means though.
 
+### GEN8
+Half of the old "license data" is set to zeroes. Some new data at the end:
+```csharp
+            if (Major >= 2)
+            {
+                reader.ReadBytes(40); // License data or encrypted something? Has quite high entropy
+                reader.ReadSingle(); // 30.0, maybe FPS?
+                reader.ReadUInt32(); // 1
+                reader.ReadBytes(16); // more high entropy data
+            }
+```
+
 ### TXTR
 
 There is one new value prepended before every entry. The value I observed is 1. Everything else is exactly like it used to be. Perhaps it's now a list and 1 is the count or something?
