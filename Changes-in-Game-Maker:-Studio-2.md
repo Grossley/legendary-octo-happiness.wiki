@@ -78,12 +78,12 @@ At the end of the old room entry (but before the lists) there is a pointer to th
         {
             Instances = 2,
             Tiles = 4,
-            Backgrounds = 1,
+            Background = 1,
             Assets = 3
         }
         public class Layer
         {
-            UndertaleString LayerName; // "Instances" // "Tiles_1" // "Backgrounds"
+            UndertaleString LayerName; // "Instances" // "Tiles_1" // "Background"
             uint LayerId; // 0 // 1 // 2
             LayerType LayerType; // 2 // 4 // 1
             uint LayerDepth; // 0 // 100 // 200
