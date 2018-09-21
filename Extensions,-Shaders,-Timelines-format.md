@@ -51,7 +51,7 @@ Each item:
 ```
 
 ### SHDR
-TODO
+https://github.com/krzys-h/UndertaleModTool/issues/13
 
 ### TMLN
 TODO
