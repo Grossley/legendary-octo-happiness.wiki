@@ -25,7 +25,7 @@ Half of the old "license data" is set to zeroes. Some new data at the end:
 
 ### TXTR
 
-There is one new value prepended before every entry. The value I observed is 1. Everything else is exactly like it used to be. Perhaps it's now a list and 1 is the count or something?
+There is one new value prepended before every entry. The value I observed is 1, but apparently there are others too. Everything else is exactly like it used to be.
 
 ### BGND
 
