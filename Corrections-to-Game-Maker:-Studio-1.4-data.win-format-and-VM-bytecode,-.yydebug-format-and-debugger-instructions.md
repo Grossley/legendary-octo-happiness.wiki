@@ -184,13 +184,13 @@ this matches LocalsCount (see second part of FUNC)
 seems to always be 0
 
 ### VARI
-This I still have a lot of doubt about. This chunk is different - it's NOT a simple ListChunk. It doesn't even have an item count (or we still don't fully get the structure), so you have to read until you reach the length of the chunk. The chunk can be defined as follows:
+This I still have a lot of doubt about. This chunk is different - it's NOT a simple ListChunk. It doesn't even have an item count, so you have to read until you reach the length of the chunk. The chunk can be defined as follows:
 ```csharp
 public class UndertaleChunkVARI : UndertaleChunk
 {
-    uint Unknown1 { get; set; } // max value of UndertaleVariable.Unknown
-    uint Unknown1Again { get; set; } // the same as Unknown1
-    uint Unknown2 { get; set; }
+    uint InstanceVarCount { get; set; }
+    uint InstanceVarCountAgain { get; set; } // the same as InstanceVarCount
+    uint MaxLocalVarCount { get; set; }
     ListWithNoCount<UndertaleVariable> List;
 }
 
@@ -198,11 +198,16 @@ public class UndertaleVariable
 {
     UndertaleString Name;
     InstanceType InstanceType; // (int32)
-    int Unknown; // some kind of 'parent object' identifier? either 0 or increasing numbers, with the exception of a couple -10
+    int VarID;
     uint Occurrences;
     Ptr<UndertaleInstruction> FirstAddress; // this is a pointer to the instruction, NOT the reference object after it, and the offsets later follow this rule too
 }
 ```
+
+The variables have two ID pools, and the ID is stored in UndertaleVariable.VarID:
+* global and instance variables are in one pool. The max ID is stored in both InstanceVarCount and InstanceVarCountAgain fields of the VARI chunk
+* local variables have a separate pool. The ID always matches their index on the CodeLocals list for a given code block. The max ID in this pool is stored in the MaxLocalVarCount field of the VARI chunk.
+* argument0..argumentN and other builtin variables (x, y, etc.) are special, they get an ID of -6, always. This matches InstanceType.Unknown, so I guess that value means 'builtin' but it's used only in this context and not anywhere else.
 
 ### FUNC
 Another non-standard chunk. This one is way simpler though, it contains two simple, item count-prefixed lists. The definitions are as follows:
@@ -334,20 +339,25 @@ Actually, https://github.com/donkeybonks/acolyte/wiki/Bytecode#0xff-break has a 
 ### PUSHENV/POPENV
 Again, explained quite well at https://github.com/donkeybonks/acolyte/wiki/Bytecode#0xbb-pushenv
 
+If you don't know much about GML, you might be wondering what are these offsets really used for. Well, it turns out that the with() statement is actually a loop! If there are multiple objects matching your query, popenv will jump back for another iteration, and if there are no object matching your query, pushenv will skip your code entirely.
+
 ### B/BT/BF offsets are Int23?!?!
 The offset of there instructions is specified to be Int24 (3 bytes), but in fact, if you read it like that, negative offsets don't work properly. It turns out, the value is actually an Int23, with the most significant byte being some kind of a flag that is set for only one instruction in the whole Undertale bytecode (and I have no idea what it means)
+
+### InstanceType.StackTopOrGlobal
+That is not a thing that exists. A value of 0 means that either you are actually referring to a game object with ID 0, or the instruction just doesn't use the instance type at all (see info about array push/pop below)
 
 ### Accessing arrays
 > When parsing a Variable, if the Type is VariableType.Array: the index is at the stack top and has to be popped, and is followed by the Int16 -5, which also has to be popped. When an array is pushed and the Dup instruction occurs, the index is also duplicated.
 
-Okay, first, it's not -5 but it can be any InstanceType (where -5 = global). I'm not sure how it relates to the InstanceType in the instruction itself, I'm just overriding the instruction with what I find on the stack.
+Okay, first, it's not -5 but it can be any InstanceType (where -5 = global). For arrays, the push/pop instruction doesn't contain an InstanceType at all, so just override it with what you find on the stack.
 
 Second, the DUP instruction was already explained - this behavior is not connected with that being an array index, it has to do with the additional parameter to DUP that was hiding in 'padding'.
 
 ### Accessing instance parameters
 > When Pop's or Push's InstanceType is InstanceType.StackTopOrGlobal, if Type is VariableType.StackTop then one additional value, representing the instance, will be popped from the stack.
 
-The part about `InstanceType.StackTopOrGlobal` is likely wrong, I ended up ignoring it and looking at just the `VariableType` and it seems to work fine now.
+The part about `InstanceType.StackTopOrGlobal` is wrong, see the two points above. Perhaps something in the old bytecode worked like that, but I expect it was actually controlled by another flag (one of the flags that we refer to as 'array' for now because all of them are always set or not)
 
 ### Final value in reference chains
 The NextReferenceOffset at the end of the chain (you can count which one it is by using Occurrences from FUNC or VARI block) seems to have some meaningful value. I'm not sure what meaning it has though. It seems to be always increasing when you are iterating over the list, but the pattern is not clear. I've noticed that if you want to add references to additional builtin functions, you can just put 0 there and it works without any problems.
