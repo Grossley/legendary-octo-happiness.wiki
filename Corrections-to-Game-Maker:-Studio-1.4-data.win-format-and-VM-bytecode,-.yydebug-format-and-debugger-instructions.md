@@ -23,6 +23,18 @@ This is actually a list of rooms. Seems to be used to control the order of the r
 ### OPTN.Info
 Doesn't seem to actually be a duplicate of GEN8.Info. Unknown for now.
 
+### LANG
+This is a new chunk in bytecode 16 (TODO: verify). Structure as follows:
+
+```csharp
+class UndertaleChunkLANG
+{
+    uint Unknown1 = 1;
+    uint Unknown2 = 0;
+    uint Unknown3 = 0;
+}
+```
+
 ### SPRT.Unknown
 These are collision masks. The first uint32 is the count, then a stream of standard 1 bit-per-pixel bitmaps follows (i.e. width rounded up to fill full byte). After all of the images are done, everything is padded with zeroes so that the next entry starts aligned to a 4-byte boundary.
 
