@@ -1,5 +1,5 @@
 ### v15 vs v16
-TODO: test if these are actually bytecode related, or just a newer version of GMS runtime (like with the padding)
+TODO: test if these are actually bytecode related, or just a newer version of GMS runtime (like with the padding or GMS2 stuff)
 
 v15 | v16
 --- | ---
