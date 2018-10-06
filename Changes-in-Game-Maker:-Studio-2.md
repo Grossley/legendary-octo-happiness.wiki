@@ -1,4 +1,4 @@
-***Very work in progress, I'm not sure about half of the stuff***
+***TODO: figure out the meaning of all the new values***
 
 This document describes the changes to the data format of Game Maker: Studio 2 compared to Game Maker: Studio 1.4. I assume you are familiar with how the old version worked because the changes are not that huge - if you are not, please read some other resources first.
 
