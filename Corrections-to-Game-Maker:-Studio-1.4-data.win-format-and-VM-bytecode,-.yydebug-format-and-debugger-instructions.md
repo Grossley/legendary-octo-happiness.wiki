@@ -4,7 +4,7 @@ These are some great resources about GM:S data file format and VM bytecode:
 * https://github.com/PoroCYon/Altar.NET
 * https://github.com/WarlockD/GMdsam
 
-This page is my list of corrections to things that have either changed in newer versions, or were just plain wrong. I hope I didn't miss anything because I'm trying to collect all of these after some time of random discoveries. Everything I write is valid for bytecode version 0x10 (== latest version of Undertale at the moment of writing)
+This page is my list of corrections to things that have either changed in newer versions, or were just plain wrong. I hope I didn't miss anything because I'm trying to collect all of these after some time of random discoveries. Everything I write is valid for bytecode version 16 and 15, I have not researched older ones yet.
 
 ## Unpacking / data structure
 
@@ -185,6 +185,9 @@ ID to OBJT? not sure what it does, but the object name has something to do with 
 
 ### ROOM.Views.ObjectId
 ID into OBJT, reference to player object for this view?
+
+### ROOM.GameObjects
+Contains a new unknown uint32 field in bytecode >= 16
 
 ### TPAG.SpritesheetId
 ID into TXTR, of course
