@@ -1,6 +1,8 @@
 Undertale version | Bytecode | MD5 checksum of data.win | Other notes
 --- | :---: | --- | ---
-v1.00 | 14 | d0822e279464db858682ca99ec4cbbff (Windows, Steam)<br>b8937c236b4cd2ef6de3513f5be282d1 (OSX, Steam) | the only version not supported by UndertaleModTool right now
+v1.00 | 14<br>GMS 1.4.1567 | d0822e279464db858682ca99ec4cbbff (Windows, Steam)<br>b8937c236b4cd2ef6de3513f5be282d1 (OSX, Steam) | the only version not supported by UndertaleModTool right now
+v1.001 | 15<br>GMS 1.4.1690 | cd48b89b6ac6b2d3977f2f82726e5f12 (Windows, Steam)<br>dd9179255566e722f7a709c56ace912a (OS X, Steam) |
+v1.001 | 15<br>GMS 1.4.1757 | 88ae093aa1ae0c90da0d3ff1e15aa724 (Linux, Steam) | the first Linux release
 v1.001 | 15 | cd48b89b6ac6b2d3977f2f82726e5f12 (Windows, Steam)<br>88ae093aa1ae0c90da0d3ff1e15aa724 (Linux, Steam)<br>dd9179255566e722f7a709c56ace912a, 2a840c78198d5d0c14fe25dfd44f1b6c, f9c72be740313c4dfa3af5e71760d12f, a3aedacc024c96df05cf262a8f60770c (OSX, Steam, there were multiple updates at the same version number - listed in order of releases) | the first version with Linux support
 v1.001 | 16 | e3a0ec9e30493a1c08818755d8a4ae0d (PS Vita) | initial PS-Vita release
 v1.01 | 16 | ece5d15dff0ff5c20a94d3dc78a30361 (PS Vita)<br>**No PC version** | 
@@ -22,3 +24,4 @@ Also see the official changelog at https://undertale.com/help/
 If you have data on any other versions, please let me know!
 
 TODO: Check if Steam and non-Steam versions are the same
+TODO: The version number for GMS 1.4.1539 seems wrong - there is no such version, and if it was, it would be a downgrade, but that's what the data file says
