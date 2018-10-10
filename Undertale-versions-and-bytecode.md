@@ -17,4 +17,6 @@ v1.11 | 16, GMS2 | 113EF42E8CB91E5FAF780C426679EC3A (Switch)<br>**No PC version 
 
 Some of the data is collected by me ([@krzys-h](https://github.com/krzys-h)), some more was contributed by [@Mc-muffin](https://github.com/Mc-muffin): https://github.com/krzys-h/UndertaleModTool/issues/22#issuecomment-428004703
 
+Also see the official changelog at https://undertale.com/help/
+
 If you have data on any other versions, please let me know!
