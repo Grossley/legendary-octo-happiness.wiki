@@ -12,4 +12,4 @@ snd_sound7: GroupID=1 AudioID=3
 
 ```
 
-If the game doesn't use audio groups, then AGRP is empty (you don't even get a default 0 entry for the stuff inside data.win!)
+If the game doesn't use audio groups, then AGRP is totally empty (you don't even get a default 0 entry for the stuff inside data.win!)
