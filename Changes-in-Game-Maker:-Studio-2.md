@@ -19,7 +19,7 @@ Half of the old "license data" is set to zeroes. Some new data at the end:
                 byte GMS2License1[40]; // License data or encrypted something? Has quite high entropy
                 float GMS2Unknown1MaybeFPS = 30.0f;
                 uint GMS2Unknown2 = 1;
-                byte[] GMS2License2[16]; // more high entropy data
+                byte GMS2License2[16]; // more high entropy data
             }
 ```
 
