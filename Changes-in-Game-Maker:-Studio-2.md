@@ -1,4 +1,4 @@
-***TODO: figure out the meaning of all the new values***
+***Not all of this is fully figured out and verified, please report any mistakes!***
 
 This document describes the changes to the data format of Game Maker: Studio 2 compared to Game Maker: Studio 1.4. I assume you are familiar with how the old version worked because the changes are not that huge - if you are not, please read some other resources first.
 
@@ -16,10 +16,10 @@ Half of the old "license data" is set to zeroes. Some new data at the end:
 ```csharp
             if (Major >= 2)
             {
-                reader.ReadBytes(40); // License data or encrypted something? Has quite high entropy
-                reader.ReadSingle(); // 30.0, maybe FPS?
-                reader.ReadUInt32(); // 1
-                reader.ReadBytes(16); // more high entropy data
+                byte GMS2License1[40]; // License data or encrypted something? Has quite high entropy
+                float GMS2Unknown1MaybeFPS = 30.0f;
+                uint GMS2Unknown2 = 1;
+                byte[] GMS2License2[16]; // more high entropy data
             }
 ```
 
@@ -29,24 +29,22 @@ There is one new value prepended before every entry. The value I observed is 1, 
 
 ### BGND
 
-The backgrounds now don't go here - they go into SPRT. This chunk is just tile sets now. The structure starts off the same but there is some tile set parameters added at the end of every entry (values for two example entries listed in the comments)
+The backgrounds now don't go here - they go into SPRT. This chunk is just tile sets now. The structure starts off the same but there is some tile set parameters added at the end of every entry (some additional example values listed in the comments)
 
 ```csharp
             if (data.GEN8.Major >= 2)
             {
-                reader.ReadUInt32(); // 2/2
-                reader.ReadUInt32(); // TileWidth = 32/64
-                reader.ReadUInt32(); // TileHeight = 32/64
-                reader.ReadUInt32(); // OutputBorderX = 2/2
-                reader.ReadUInt32(); // OutputBorderY = 2/2
-                reader.ReadUInt32(); // 32/23
-                uint ItemsPerTileCount = reader.ReadUInt32(); // 1/32
-                uint TileCount = reader.ReadUInt32(); // 1024/1024 = 32*32? = TileCount?
-                reader.ReadUInt32(); // 0/0
-                reader.ReadUInt32(); // 66666/66666
-                reader.ReadUInt32(); // 0/0
-                for (int i = 0; i < TileCount*ItemsPerTileCount; i++)
-                    reader.ReadUInt32(); // TileId?
+                uint UnknownAlways2 = 2; // 2/2
+                uint TileWidth = 32; // 32/64
+                uint TileHeight = 32; // 32/64
+                uint OutputBorderX = 2; // 2/2
+                uint OutputBorderY = 2; // 2/2
+                uint TileColumns = 32; // 32/23
+                uint ItemsPerTileCount = 1; // 1/32
+                uint TileCount = 1024; // 1024/1024
+                uint UnknownAlwaysZero = 0;
+                long FrameLength = 66666; // time for each frame (in microseconds seemingly)
+                uint TileIds[TileCount*ItemsPerTileCount];
             }
 ```
 
@@ -58,11 +56,11 @@ There is some more data inserted after OriginY and before the list of textures s
 // ... after OriginY
             if (data.GEN8.Major >= 2)
             {
-                reader.ReadInt32(); // -1
-                reader.ReadUInt32(); // 1
-                reader.ReadUInt32(); // 0
-                reader.ReadSingle(); // 15.0 = animation speed?
-                reader.ReadUInt32(); // 0
+                int GMS2Unknown1 = -1;
+                uint GMS2Unknown2 = 1;
+                uint GMS2Unknown3 = 0;
+                float GMS2Unknown4 = 15.0f; // animation speed?
+                uint GMS2Unknown5 = 0;
             }
 // ... before Textures
 ```
@@ -87,40 +85,40 @@ At the end of the old room entry (but before the lists) there is a pointer to th
             uint LayerId; // 0 // 1 // 2
             LayerType LayerType; // 2 // 4 // 1
             uint LayerDepth; // 0 // 100 // 200
-            uint Unknown4; // 0 // 0 // 0
-            uint Unknown5; // 0 // 0 // 0
-            uint Unknown6; // 0 // 0 // 0
-            uint Unknown7; // 0 // 0 // 0
-            uint Unknown8; // 1 // 1 // 1
+            float XOffset; // 0 // 0 // 0
+            float YOffset; // 0 // 0 // 0
+            float HSpeed; // 0 // 0 // 0
+            float VSpeed; // 0 // 0 // 0
+            bool IsVisible; // 1 // 1 // 1
             // one of the type-dependent classes below follows
         }
 
         public class LayerInstancesData
         {
             uint InstanceCount;
-            uint InstanceIds[InstanceCount]; // 100000, 100001, 100002, 100003 - probably instance ids from GameObjects list in the room
+            uint InstanceIds[InstanceCount]; // 100000, 100001, 100002, 100003 // Instance IDs for objects defined in UndertaleRoom.GameObjects list
         }
 
         public class LayerTilesData
         {
-            uint Unknown9; // if I had to guess this is probably tile set id (i.e. ID into BGND)
+            ResourceId<BGND> Background; // tile set ID (i.e. ID into BGND)
             uint TilesX;
             uint TilesY;
-            uint TileData[TilesX*TilesY]; // values unknown, but I'm guessing they are related to the big array at the end of backgrounds
+            uint TileData[TilesX*TilesY]; // Values from the big array at the end of BGND object
         }
 
         public class LayerBackgroundData
         {
-            uint BackgroundCount; // always 1 (or 0 if not set?) I guess as there is no way to assign multiple in the editor
-            uint Background[BackgroundCount]; // probably ID in SPRT (!!!)
-            uint Unknown10; // 0
-            uint Unknown11; // 0
-            uint Unknown12; // 0
-            uint Unknown13; // 0
-            int Unknown14; // -1
-            uint Unknown15; // 0
-            float AnimationSpeed; // 15.0
-            uint Unknown17; // 0
+            bool Visible;
+            bool Foreground;
+            ResourceId<SPRT> Sprite; // ID into SPRT (!!!!!!!!!)
+            bool TiledHorizontally;
+            bool TiledVertically;
+            bool Stretch;
+            int Color; // (includes alpha channel)
+            float FirstFrame;
+            float AnimationSpeed;
+            int AnimationSpeedType; // 0 = in FPS, 1 = "frames per game frame"
         }
 
         public class LayerAssetsData
@@ -135,16 +133,16 @@ At the end of the old room entry (but before the lists) there is a pointer to th
             public class SpriteEntry
             {
                 UndertaleString Name;
-                uint Unknown1; // 3
-                uint Unknown2; // 0x1a0 / 0x360 / 0x3c0 / 0x5c0
-                uint Unknown3; // 0x280 / 0x380 / 0x600 / 0x6c0
-                float ScaleX; // 1.0
-                float ScaleY; // 1.0
-                int Unknown6; // -1
-                float AnimationSpeed; // 15.0
-                uint Unknown8; // 0
-                uint Unknown9; // 0
-                uint Unknown10; // 0
+                ResourceId<SPRT> Sprite;
+                int X;
+                int Y;
+                float ScaleX;
+                float ScaleY;
+                int Color;
+                float AnimationSpeed;
+                int AnimationSpeedType; // 0 = in FPS, 1 = "frames per game frame"
+                float FrameIndex;
+                float Rotation;
             }
         }
 ```
