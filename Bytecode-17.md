@@ -1,3 +1,5 @@
+**This research is work-in-progress***
+
 A new bytecode version appeared (another one?!?!). Available in the beta GMS2 runtime (2.2.1+), and already spotted in the wild in a few games (https://github.com/krzys-h/UndertaleModTool/issues/70#issuecomment-438825519). Huge thanks to @colinator27 and @LinXP for work on researching this.
 
 ### TGIN: New chunk
