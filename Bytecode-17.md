@@ -52,3 +52,6 @@ A new int32 value between ScaleY and the Glyphs list
         UndertalePointerList<Glyph> Glyphs;
     }
 ```
+
+### YYC games
+YYC games no longer have empty CODE, VARI and FUNC chunks. Instead, these chunks don't exist at all. See https://github.com/krzys-h/UndertaleModTool/issues/89
