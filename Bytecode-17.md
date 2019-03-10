@@ -3,7 +3,7 @@ A new bytecode version appeared (another one?!?!). Available in the beta GMS2 ru
 ### TGIN: New chunk
 For discussion, see: https://github.com/krzys-h/UndertaleModTool/issues/70
 
-This is a new chunk that seems to stand for Texture Group INfo. Here is the specification:
+This is a new chunk that seems to stand for Texture Group INfo. Probably related to performance improvements mentioned in release notes for this runtime. Here is the specification:
 ```
 TGIN structure - likely stands for Texture Group Info
 Chunk introduced in 2.2.1 with new texture functions
