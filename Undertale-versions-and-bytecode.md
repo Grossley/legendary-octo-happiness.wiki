@@ -6,7 +6,7 @@ v1.001 | 15<br>GMS1.4.1757 | 88ae093aa1ae0c90da0d3ff1e15aa724 (Linux, Steam) | t
 v1.001 | 15<br>GMS1.4.1763 | 2a840c78198d5d0c14fe25dfd44f1b6c (OSX, Steam) | there were multiple OS X updates at the same version number - listed in order of releases
 v1.001 | 15<br>GMS1.4.1763 | f9c72be740313c4dfa3af5e71760d12f (OSX, Steam) |
 v1.001 | 15<br>GMS1.4.1763 | a3aedacc024c96df05cf262a8f60770c (OSX, Steam) |
-v1.001 | 16<br>GMS1.4.1539 | e3a0ec9e30493a1c08818755d8a4ae0d (PS Vita) | initial PS-Vita release
+v1.001 | 16<br>GMS1.4.1539 | e3a0ec9e30493a1c08818755d8a4ae0d (PS Vita)<br>21b4c0e0f8f53dc6515e0b4673b14031 (PS4) | initial PS-Vita and PS4 releases
 v1.01 | 16<br>GMS1.4.1539 | ece5d15dff0ff5c20a94d3dc78a30361 (PS Vita)<br>**No PC version** | 
 v1.02 | 16<br>GMS1.4.1539 | d703c5eb2f4fd911d6d5596fe52cf3ca (PS Vita)<br>**No PC version** |
 v1.03 | 16<br>GMS1.4.1539 |  183096942ea8a0ad1792c7ba21995372 (PS Vita)<br>**No PC version** |
