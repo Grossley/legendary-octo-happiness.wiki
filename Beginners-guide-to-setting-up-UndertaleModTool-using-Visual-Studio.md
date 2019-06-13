@@ -12,3 +12,5 @@ Troubleshooting section:
 Error: "UndertaleModTool.exe is missing"
 
 ![UndertaleModTool.exe is missing error.](https://cdn.discordapp.com/attachments/568950566122946580/588710284147949569/Visual_Studio_error.png)
+
+![Visual Studio Error](https://cdn.discordapp.com/attachments/568950566122946580/588711081577283629/Visual_Studio_error.png)
