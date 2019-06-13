@@ -9,4 +9,5 @@ Note: If Visual Studio says "We're preparing for first use. This may take a few 
 
 Troubleshooting section:
 
-Comment to be written.
+Error: "UndertaleModTool.exe is missing"
+https://cdn.discordapp.com/attachments/568950566122946580/588710284147949569/Visual_Studio_error.png
