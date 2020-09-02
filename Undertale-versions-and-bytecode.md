@@ -1,6 +1,6 @@
 Undertale version | Bytecode<br>GMS version | MD5 checksum of data.win | Other notes
 --- | :---: | --- | ---
-v1.00 | 14<br>GMS1.4.1567 | d0822e279464db858682ca99ec4cbbff (Windows, Steam)<br>b8937c236b4cd2ef6de3513f5be282d1 (OSX, Steam) | ~~the only version not supported by UndertaleModTool right now~~ UndertaleModTool, as of writing this, now supports this version, but not in an official release - you need to use the `dev` branch version right now
+v1.00 | 14<br>GMS1.4.1567 | d0822e279464db858682ca99ec4cbbff (Windows, Steam)<br>b8937c236b4cd2ef6de3513f5be282d1 (OSX, Steam) | ~~the only version not supported by UndertaleModTool right now~~ UndertaleModTool now supports this version.
 v1.001 | 15<br>GMS1.4.1690 | cd48b89b6ac6b2d3977f2f82726e5f12 (Windows, Steam)<br>dd9179255566e722f7a709c56ace912a (OS X, Steam) |
 v1.001 | 15<br>GMS1.4.1757 | 88ae093aa1ae0c90da0d3ff1e15aa724 (Linux, Steam) | the first Linux release
 v1.001 | 15<br>GMS1.4.1763 | 2a840c78198d5d0c14fe25dfd44f1b6c (OSX, Steam) | there were multiple OS X updates at the same version number - listed in order of releases
