@@ -1,4 +1,4 @@
-So DELTARUNE started using audio groups, huh? They appear to basically be detached files with audio data. Audio group 0 is in the data.win directly, higher ones are stored in audiogroup*n*.dat. The format is just a FORM chunk with just AUDO in it.
+Audio groups basically is detached files with audio data. Audio group 0 is in the data.win directly, higher ones are stored in audiogroup*n*.dat. The format is a FORM chunk with just AUDO in it.
 
 The SOND entries have two values, GroupID and AudioID. GroupID specifies the file for the group, and AudioID is the index in AUDO chunk for that group, so the structure goes something like this:
 ```
