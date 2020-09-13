@@ -6,7 +6,7 @@ Note: If it needs to install more then let it install more and then, once comple
 Note: If Visual Studio says "We're preparing for first use. This may take a few minutes" then you may have to wait 15-20 minutes to complete setup depending on your computer. 
 5. If all steps are completed correctly UndertaleModTool should now open without issue. If you are encountering errors, please contact us on Discord to help troubleshoot the issue.
 
-Troubleshooting section:
+## Troubleshooting section
 
 - .NET dependencies are not installed error
 
