@@ -10,13 +10,13 @@ Note: If Visual Studio says "We're preparing for first use. This may take a few 
 
 - .NET dependencies are not installed error
 
-If you have encountered errors like the ones shown below and/or if you are prompted for .NET version 4.6.1 upon startup please "Modify" the Visual Studio Installer and then download the .NET when prompted. Alternatively, you may download and install the required .NET [here at this link](https://dotnet.microsoft.com/download/thank-you/net461-developer-pack) directly, which may be faster.
+If you have encountered errors like the ones shown below and/or if you are prompted for .NET Framework 4.6.1 upon startup please "Modify" the Visual Studio Installer and then download the .NET when prompted. Alternatively, you may download and install the required dependencies [on .NET's website](https://dotnet.microsoft.com/download/thank-you/net461-developer-pack) directly, which may be faster.
 
 ![.NET Error](https://cdn.discordapp.com/attachments/568950566122946580/588711081577283629/Visual_Studio_error.png)
 
 - "UndertaleModTool.exe is missing"
 
-This error usually occurs if .NET is not installed. However, if it occurs afterwards, then try the following: Keep selecting "Run" in Visual Studio and then, when "UndertaleModTool.exe is missing" is the only error remaining, close Visual Studio, reopen the .SLN file, and then select "Run" again. 
+This error usually occurs if .NET is not installed. However, if it occurs afterwards, then try the following: Keep selecting "Run" in Visual Studio and then, when "UndertaleModTool.exe is missing" is the only error remaining, close Visual Studio, reopen the project, and then select "Run" again. 
 
 ![UndertaleModTool.exe is missing](https://cdn.discordapp.com/attachments/568950566122946580/588710284147949569/Visual_Studio_error.png)
 
