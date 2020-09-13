@@ -12,10 +12,10 @@ This page is a list of corrections to things that have either changed in newer v
 https://pcy.ulyssis.be/undertale/unpacking-corrected sometimes specifies List<T> for things that are simple lists, not lists of pointers. If in doubt, check the UndertaleModTool source code.
 
 ### GEN8.Debug
-This is a flag that disables the Game Maker: Studio debugger. If you disable it, the game will wait on the splash screen for the debugger to connect, listening on port...
+This is a flag that disables the debugger. If you disable it, the game will wait on the splash screen for the debugger to connect, listening on a port...
 
 ### GEN8.SteamAppID
-... configured here! This is not the SteamID, I couldn't find the actual SteamID anywhere.
+... configured here! This is not the SteamID, no actual SteamID can be found from anywhere.
 
 ### GEN8.PaddingNumbers
 This is actually a list of rooms. Seems to be used to control the order of the rooms, as without it `room_prev` and `room_next` GML functions start to misbehave and `room_goto` works fine.
@@ -24,7 +24,7 @@ This is actually a list of rooms. Seems to be used to control the order of the r
 Doesn't seem to actually be a duplicate of GEN8.Info. Unknown for now.
 
 ### LANG
-This is a new chunk in bytecode 16 (TODO: verify). Structure as follows:
+This is a new chunk in bytecode 16 (TODO: verify). Structure is as follows:
 
 ```csharp
 class UndertaleChunkLANG
@@ -38,17 +38,17 @@ class UndertaleChunkLANG
 ### SPRT.Unknown
 These are collision masks. The first uint32 is the count, then a stream of standard 1 bit-per-pixel bitmaps follows (i.e. width rounded up to fill full byte). After all of the images are done, everything is padded with zeroes so that the next entry starts aligned to a 4-byte boundary.
 
-I did not find any relationship between the collision masks and the SPRT.SepMasks field.
+For now, no relationship between the collision masks and the SPRT.SepMasks field is found.
 
 ### FONT.Glyphs.Unknown
-Don't remember where I found it, but it's apparently
+It's apparently:
 ```csharp
 ushort Shift;
 uint Offset;
 ```
 
 ### OBJT.ShapePoints
-What shape points?! This is a list of events and associated event handlers. The structure is as follows (yes, this is one list inside another, containing objects that have a third list in them...):
+This is a list of events and associated event handlers. The structure is as follows (yes, this is one list inside another, containing objects that have a third list in them...):
 ```csharp
     public UndertalePointerList<UndertalePointerList<Event>> Events;
 
@@ -97,7 +97,7 @@ The outermost list always has 13 items: one for each event type
     }
 ```
 
-The inner list can contain any number of elements (including 0), depending on what event handlers are added to the object. The Action class contains a field that determines the subtype, the possible subtypes are as follows (names taken from GM:S interface):
+The inner list can contain any number of elements (including 0), depending on what event handlers are added to the object. The Action class contains a field that determines the subtype, the possible subtypes are as follows (names taken from GMS interface):
 ```csharp
     public enum EventSubtypeStep : uint
     {
@@ -173,7 +173,7 @@ The inner list can contain any number of elements (including 0), depending on wh
     }
 ```
 
-The innermost `Event.Actions` list seems to always contain exactly one entry - this is probably because AFAIK the newer versions of GM:S compile the drag-and-drop blocks into GML bytecode anyway, this was probably used before that.
+The innermost `Event.Actions` list seems to always contain exactly one entry - this is probably because AFAIK the newer versions of GMS compile the drag-and-drop blocks into GML bytecode anyway, this was probably used before that.
 
 For possible meaning of the values, see https://github.com/WarlockD/GMdsam/blob/26aefe3e90a7a7a1891cb83f468079546f32b4b7/GMdsam/GameMaker/ChunkTypes.cs#L466 (although I didn't check it)
 
@@ -181,7 +181,7 @@ Or, if you prefer to look at the lists in visual form (this is a fragment of obj
 ![](https://i.imgur.com/Ar7j1IZ.png)
 
 ### ROOM.Backgrounds.ObjectId
-ID to OBJT? not sure what it does, but the object name has something to do with backgrounds
+Could be ID to OBJT. The object name has something to do with backgrounds.
 
 ### ROOM.Views.ObjectId
 ID into OBJT, reference to player object for this view?
@@ -190,16 +190,16 @@ ID into OBJT, reference to player object for this view?
 Contains a new unknown uint32 field in bytecode >= 16
 
 ### TPAG.SpritesheetId
-ID into TXTR, of course
+ID into TXTR.
 
 ### CODE.Unknown (the first one)
 this matches LocalsCount (see second part of FUNC)
 
 ### CODE.Unknown (the second one)
-seems to always be 0
+Seems to always be 0.
 
 ### VARI
-This I still have a lot of doubt about. This chunk is different - it's NOT a simple ListChunk. It doesn't even have an item count, so you have to read until you reach the length of the chunk. The chunk can be defined as follows:
+There is still have a lot of doubt about it. This chunk is NOT a simple ListChunk. It doesn't even have an item count, so you have to read until you reach the length of the chunk. The chunk can be defined as follows:
 ```csharp
 public class UndertaleChunkVARI : UndertaleChunk
 {
@@ -225,7 +225,7 @@ The variables have two ID pools, and the ID is stored in UndertaleVariable.VarID
 * argument0..argumentN and other builtin variables (x, y, etc.) are special, they get an ID of -6, always. This matches InstanceType.Unknown, so I guess that value means 'builtin' but it's used only in this context and not anywhere else.
 
 ### FUNC
-Another non-standard chunk. This one is way simpler though, it contains two simple, item count-prefixed lists. The definitions are as follows:
+Another non-standard chunk. It contains two simple, item count-prefixed lists. The definitions are as follows:
 ```csharp
 public class UndertaleChunkFUNC : UndertaleChunk
 {
@@ -266,7 +266,7 @@ The chunk starts with a normal PointerList, followed by the actual PNG blobs.
 ### AUDO
 > or was it Length + 4?
 
-it wasn't ;) But keep in mind the paddings (see below)
+It wasn't. But keep in mind the paddings (see below).
 
 ### Paddings
 
@@ -274,8 +274,8 @@ The last piece of the puzzle to fully recreating byte-for-byte data.win from dec
 
 Most of these can probably be refactored into some more generic rules...
 
-* SPRT: as mentioned before, the masks are padded so that they end on 4-byte boundary
-* FONT: i don't get it but it's
+* SPRT: as mentioned before, the masks are padded so that they end on 4-byte boundary.
+* FONT:
 ```csharp
     for (ushort i = 0; i < 0x80; i++)
         writer.Write(i);
@@ -284,7 +284,7 @@ Most of these can probably be refactored into some more generic rules...
 ```
 * STRG: padded to end on 128-byte boundary (or TXTR padded to start on 128-byte?)
 * TXTR: texture blobs are padded to always start on 128-byte boundaries
-* AUDO: every entry (except the last one!) is padded to end on 4-byte boundaries
+* AUDO: every entry (except the last one) is padded to end on 4-byte boundaries
 
 For GMS versions >= 2.x and >= 1.9999 there is one additional rule:
 * Every chunk has to start on a 16-byte boundary. Padding is added to the length of previous chunk.
@@ -310,7 +310,7 @@ The https://pcy.ulyssis.be/undertale/decompilation-corrected description of POP 
         Block2
             Destination : Reference<Variable>
 
-Moreover, the description `Types.First is Int32, the value will be on top of the stack, even before array access parameters!` is a little bit vague, Altar.NET seems to have gotten it wrong too. I don't know how to explain it better myself, so here is a piece of code that properly executes it:
+Moreover, the description ("Types.First is Int32, the value will be on top of the stack, even before array access parameters!") is a little bit vague, Altar.NET seems to have gotten it wrong too. Here is a piece of code that properly executes it:
 
 ```csharp
     // ...
@@ -329,10 +329,10 @@ Moreover, the description `Types.First is Int32, the value will be on top of the
     statements.Add(new AssignmentStatement(target, val));
 ```
 
-TODO: "magic array pop"? have I seen that? Decoding by hand gives `pop.v.e obj_solidexwide.somevariable` which would make sense if only obj_solidexwide had any instance variables... (unless that came from a different game or something)
+TODO: "magic array pop"? Decoding by hand gives `pop.v.e obj_solidexwide.somevariable` which would make sense if only obj_solidexwide had any instance variables... (unless that came from a different game or something)
 
 ### The DUP instruction
-The DUP instruction takes one additional argument (where 'padding' normally goes) that specifies how many items will be duplicated. I assume it always copies `padding+1` items, but I never tested values other than padding=0 and padding=1  (TODO: I should check what other values would do).
+The DUP instruction takes one additional argument (where 'padding' normally goes) that specifies how many items will be duplicated. I assume it always copies `padding+1` items, but values other than padding=0 and padding=1 is not tested there (TODO: check what other values would do).
 
 This means, if your stack looks like this:
 ```
@@ -346,42 +346,42 @@ but after `DUP 1`:
 ```
 1 2 3 4 5 4 5
 ```
-This is often used when working with arrays, as to access the array you need two values on the stack (index and InstanceType)
+This is often used when working with arrays, as to access the array you need two values on the stack (index and InstanceType).
 
 ### The BREAK instruction
-Actually, https://github.com/donkeybonks/acolyte/wiki/Bytecode#0xff-break has a reasonable description but I couldn't find it at first. The thing to note here is that while BREAK looks at the top of the stack, it doesn't modify the stack in any way and can usually be ignored if you are just trying to decompile bytecode to high-level representation.
+Actually, https://github.com/donkeybonks/acolyte/wiki/Bytecode#0xff-break has a reasonable description. The thing to note here is that while BREAK looks at the top of the stack, it doesn't modify the stack in any way and can usually be ignored if you are just trying to decompile bytecode to high-level representation.
 
 ### PUSHENV/POPENV
 Again, explained quite well at https://github.com/donkeybonks/acolyte/wiki/Bytecode#0xbb-pushenv
 
-If you don't know much about GML, you might be wondering what are these offsets really used for. Well, it turns out that the with() statement is actually a loop! If there are multiple objects matching your query, popenv will jump back for another iteration, and if there are no object matching your query, pushenv will skip your code entirely.
+It turns out that the with() statement is actually a loop. If there are multiple objects matching your query, popenv will jump back for another iteration, and if there are no object matching your query, pushenv will skip your code entirely.
 
-### B/BT/BF offsets are Int23?!?!
-The offset of there instructions is specified to be Int24 (3 bytes), but in fact, if you read it like that, negative offsets don't work properly. It turns out, the value is actually an Int23, with the most significant byte being some kind of a flag that is set for only one instruction in the whole Undertale bytecode (and I have no idea what it means)
+### B/BT/BF offsets are Int23?
+The offset of there instructions is specified to be Int24 (3 bytes), but in fact, if you read it like that, negative offsets don't work properly. It turns out, the value is actually an Int23, with the most significant byte being some kind of a flag that is set for only one instruction in the whole bytecode (no idea what it means).
 
 ### InstanceType.StackTopOrGlobal
-That is not a thing that exists. A value of 0 means that either you are actually referring to a game object with ID 0, or the instruction just doesn't use the instance type at all (see info about array push/pop below)
+It doesn't exist. A value of 0 means that either you are actually referring to a game object with ID 0, or the instruction just doesn't use the instance type at all (see info about array push/pop below).
 
 ### Accessing arrays
 > When parsing a Variable, if the Type is VariableType.Array: the index is at the stack top and has to be popped, and is followed by the Int16 -5, which also has to be popped. When an array is pushed and the Dup instruction occurs, the index is also duplicated.
 
-Okay, first, it's not -5 but it can be any InstanceType (where -5 = global). For arrays, the push/pop instruction doesn't contain an InstanceType at all, so just override it with what you find on the stack.
+First, it's not -5 but it can be any InstanceType (where -5 = global). For arrays, the push/pop instruction doesn't contain an InstanceType at all, so just override it with what you find on the stack.
 
 Second, the DUP instruction was already explained - this behavior is not connected with that being an array index, it has to do with the additional parameter to DUP that was hiding in 'padding'.
 
 ### Accessing instance parameters
 > When Pop's or Push's InstanceType is InstanceType.StackTopOrGlobal, if Type is VariableType.StackTop then one additional value, representing the instance, will be popped from the stack.
 
-The part about `InstanceType.StackTopOrGlobal` is wrong, see the two points above. Perhaps something in the old bytecode worked like that, but I expect it was actually controlled by another flag (one of the flags that we refer to as 'array' for now because all of them are always set or not)
+The part about `InstanceType.StackTopOrGlobal` is wrong, see the two points above. Perhaps something in the old bytecode worked like that.
 
 ### Final value in reference chains
-The NextReferenceOffset at the end of the chain (you can count which one it is by using Occurrences from FUNC or VARI block) seems to have some meaningful value. I'm not sure what meaning it has though. It seems to be always increasing when you are iterating over the list, but the pattern is not clear. I've noticed that if you want to add references to additional builtin functions, you can just put 0 there and it works without any problems.
+The NextReferenceOffset at the end of the chain (you can count which one it is by using Occurrences from FUNC or VARI block) seems to have some meaningful value. Not sure what meaning it has though. It seems to be always increasing when you are iterating over the list, but the pattern is not clear. I've noticed that if you want to add references to additional builtin functions, you can just put 0 there and it works without any problems.
 
 ### Casts to/from type Variable
-There are a lot of casts to/from variable type in the code. It seems that when executing a function, all passed parameters need to be of type VARIABLE and the return also is VARIABLE. If you forget a cast into variable type before calling a function, the VM will read something you didn't expect it to (usually 0 in my case).
+There are a lot of casts to/from variable type in the code. It seems that when executing a function, all passed parameters need to be of type VARIABLE and the return also is VARIABLE. If you forget a cast into variable type before calling a function, the VM will read something you didn't expect it to (usually 0).
 
 ## .yydebug file format
-This is a binary file format used by the debugger. If you want to attach using the GM:S debugger, you'll have to generate it - fortunately, if you already have a way to decompile bytecode into high-level sources it shouldn't be that hard (and you can probably just use assembly instead anyway, the debugger doesn't parse it in any way)
+This is a binary file format used by the debugger. If you want to attach using the debugger, you'll have to generate it.
 
 To run the debugger, first, rebuild data.win with DisableDebugger=0, then run GMDebug using commandline as follows:
 ```
@@ -392,7 +392,7 @@ The project file can actually be just an empty project, but it needs to be there
 The format itself is quite similar to data.win, but the data in the chunks is obviously different.
 
 ### FORM
-didn't change at all, but ofc contains different chunks
+didn't change at all, but ofc contains different chunks.
 
 ### SCPT
 Contains high-level source code for scripts. There is exactly as much of these as in the CODE block of main data.win, and each entry contains just one string pointer to the code.
@@ -430,7 +430,7 @@ public class UndertaleDebugChunkDBGI : UndertaleListChunk<UndertaleDebugInfo>
 ```
 
 ### INST
-Was always empty during my testing. By the name, I'm guessing "instance variables". Everyting seems to work if it's empty. If you know how to fill this, please let me know.
+Was always empty during testing, guess it's "instance variables". Everyting seems to work if it's empty. If you know how to fill this, please contact in any way.
 
 ```csharp
 public class UndertaleInstanceVars
@@ -453,4 +453,4 @@ public class UndertaleDebugChunkLOCL : UndertaleListChunk<UndertaleCodeLocals>
 ```
 
 ### STRG
-I don't think this requires any further comment, it works the same as in normal data.win
+works the same as in normal data.win.
