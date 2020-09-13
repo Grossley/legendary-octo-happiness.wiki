@@ -1,6 +1,6 @@
 Undertale version | Bytecode<br>GMS version | MD5 checksum of data.win | Other notes
 --- | :---: | --- | ---
-v1.00 | 14<br>GMS1.4.1567 | d0822e279464db858682ca99ec4cbbff (Windows, Steam)<br>b8937c236b4cd2ef6de3513f5be282d1 (OSX, Steam) | ~~the only version not supported by UndertaleModTool right now~~ UndertaleModTool now supports this version.
+v1.00 | 14<br>GMS1.4.1567 | d0822e279464db858682ca99ec4cbbff (Windows, Steam)<br>b8937c236b4cd2ef6de3513f5be282d1 (OSX, Steam) |
 v1.001 | 15<br>GMS1.4.1690 | cd48b89b6ac6b2d3977f2f82726e5f12 (Windows, Steam)<br>dd9179255566e722f7a709c56ace912a (OS X, Steam) |
 v1.001 | 15<br>GMS1.4.1757 | 88ae093aa1ae0c90da0d3ff1e15aa724 (Linux, Steam) | the first Linux release
 v1.001 | 15<br>GMS1.4.1763 | 2a840c78198d5d0c14fe25dfd44f1b6c (OSX, Steam) | there were multiple OS X updates at the same version number - listed in order of releases
@@ -20,7 +20,7 @@ v1.09 | 16<br>GMS2 | 427520a97db28c87da4220abb3a334c1 (Nintendo Switch)<br>**No 
 v1.10 | 16<br>GMS2 | cf8f7e3858bfbc46478cc155b78fb170 (Nintendo Switch)<br>**No PC version** | apparently this was just a version bump ([see discussion](https://www.reddit.com/r/Underminers/comments/9h4d6g/so_it_seems_there_are_two_version_for_nintendo/))
 v1.11 | 16<br>GMS2 | 113ef42e8cb91e5faf780c426679ec3a (Nintendo Switch)<br>**No PC version *(yet?)*** | this was the recent patch to fix the save files getting removed bug on Switch ([see discussion](https://www.reddit.com/r/Underminers/comments/9j2dbj/could_someone_download_the_111_to_see_if_there/))
 
-Some of the data is collected by me ([@krzys-h](https://github.com/krzys-h)), some more was contributed by [@Mc-muffin](https://github.com/Mc-muffin): https://github.com/krzys-h/UndertaleModTool/issues/22#issuecomment-428004703
+Some of the data is collected by [@krzys-h](https://github.com/krzys-h), some more was contributed by [@Mc-muffin](https://github.com/Mc-muffin): https://github.com/krzys-h/UndertaleModTool/issues/22#issuecomment-428004703
 
 Also see the official changelog at https://undertale.com/help/
 
