@@ -24,7 +24,7 @@ Some of the data is collected by [@krzys-h](https://github.com/krzys-h), some mo
 
 Also see the official changelog at https://undertale.com/help/
 
-If you have data on any other versions, please let me know!
+If you have data on any other versions, please let we know!
 
 TODO: Check if Steam and non-Steam versions are the same
 
