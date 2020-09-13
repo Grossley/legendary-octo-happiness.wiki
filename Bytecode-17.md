@@ -1,4 +1,6 @@
-A new bytecode version appeared (another one?!?!). Available in the beta GMS2 runtime (2.2.1+), and already spotted in the wild in a few games (https://github.com/krzys-h/UndertaleModTool/issues/70#issuecomment-438825519). **(UPDATE 2019-03-01: It's used in Switch version of DELTARUNE now)** Huge thanks to @colinator27 and @LinXP for work on researching this.
+Bytecode 17 is a new bytecode version in the GMS2 runtime (2.2.1+).
+
+Huge thanks to @colinator27 and @LinXP for work on researching this.
 
 ### TGIN: New chunk
 For discussion, see: https://github.com/krzys-h/UndertaleModTool/issues/70
