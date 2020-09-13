@@ -4,7 +4,7 @@ These are some great resources about GM:S data file format and VM bytecode:
 * https://github.com/PoroCYon/Altar.NET
 * https://github.com/WarlockD/GMdsam
 
-This page is a list of corrections to things that have either changed in newer versions, or were just plain wrong. There may be thing missed, because this is all from random researches. This is valid for bytecode version 16 and 15 - older ones isn't researched yet.
+This page is a list of corrections to things that have either changed in newer versions, or were just plain wrong. Things may be missed, because this is formed from random researches. This is valid for bytecode version 16 and 15 - older ones isn't researched yet.
 
 ## Unpacking / data structure
 
