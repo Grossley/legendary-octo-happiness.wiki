@@ -1,6 +1,6 @@
 ***Not all of this is fully figured out and verified, please report any mistakes!***
 
-This document describes the changes to the data format of Game Maker: Studio 2 compared to Game Maker: Studio 1.4. I assume you are familiar with how the old version worked because the changes are not that huge - if you are not, please read some other resources first.
+This document describes the changes to the data format of Studio 2 compared to Studio 1.4. I assume you are familiar with how the old version worked because the changes are not that huge - if you are not, please read some other resources first.
 
 ### EMBI
 
@@ -67,7 +67,7 @@ There is some more data inserted after OriginY and before the list of textures s
 
 ### ROOM
 
-This is the biggest change. GM:S 2 introduced Layers, which are a replacement for the old Depth property. The Backgrounds and Tiles lists are now always empty. GameObjects has stuff, but it's not used directly, but rather referenced from Layers. Views work like they used to.
+This is the biggest change. GMS2 introduced Layers, which are a replacement for the old Depth property. The Backgrounds and Tiles lists are now always empty. GameObjects has stuff, but it's not used directly, but rather referenced from Layers. Views work like they used to.
 
 At the end of the old room entry (but before the lists) there is a pointer to the layer list. The format is specified below (note that I mostly didn't even try to decode the meaning yet, just the structure)
 
@@ -148,4 +148,4 @@ At the end of the old room entry (but before the lists) there is a pointer to th
 ```
 
 ### OBJT.Events
-There are two new event types (for a total of 15 now). 13 is unknown, 14 is apparently named PreCreate and doesn't seem to have subtypes. It's used in literally every GM:S2 sample.
+There are two new event types (for a total of 15 now). 13 is unknown, 14 is apparently named PreCreate and doesn't seem to have subtypes. It's used in literally every GMS2 sample.
