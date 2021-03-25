@@ -74,3 +74,12 @@ For the Push instruction in bytecode 14, it obviously only has one opcode instea
 As a side note, this means that instructions like `push.e` and `pushi.e` are now equivalent.
 
 One other final note is that exiting a with statement early produces a `PopEnv` with a magic number (in both versions), and in the case of bytecode 14, it seemingly produces `00 00 F0 BC`.
+
+### v13 vs v14
+TODO: test if these are actually bytecode related, or just a newer version of GMS runtime (like with the padding or GMS2 stuff)
+
+v13 | v14
+--- | ---
+No AGRP chunk | Contains a new AGRP chunk
+
+Unknown issues regarding fonts when loading in bytecode 13, maybe a padding thing.
