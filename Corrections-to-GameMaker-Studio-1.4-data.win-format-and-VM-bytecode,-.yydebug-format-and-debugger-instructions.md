@@ -1,6 +1,6 @@
 These are some great resources about GM:S data file format and VM bytecode:
 * https://pcy.ulyssis.be/undertale/
-* https://github.com/donkeybonks/acolyte/wiki/Bytecode
+* [https://github.com/donkeybonks/acolyte/wiki/Bytecode](https://web.archive.org/web/20201230212259/https://github.com/donkeybonks/acolyte/wiki/Bytecode) (archive.org link as the original no longer exists)
 * https://github.com/PoroCYon/Altar.NET
 * https://github.com/WarlockD/GMdsam
 
