@@ -85,7 +85,7 @@ No internal room list | Internal room list
 Different values for Data.Options.Unknown1 | Data.Options.Unknown1
 Different values for Data.Options.Unknown2 | Data.Options.Unknown2
 Sounds lack audio IDs | Sounds have audio IDs
-The "and" and "or" opcodes are used for "&&" and "||" | This is not the case
+The "and" and "or" opcodes are used for "&&" and "\|\|" | This is not the case
 Different font padding? | No font padding error
 
 Unknown issues regarding fonts when loading in bytecode 13, maybe a padding thing.
