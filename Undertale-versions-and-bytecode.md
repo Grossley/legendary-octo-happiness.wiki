@@ -31,7 +31,7 @@ v1.08 | 16 | 1.4.1539 | e996649a751e5dc5182b8416168042b5 | (Linux, Steam) |
 v1.08 | 16 | 1.4.1539 | 5cdb1e4dba5847bf92d7bf8f867952aa | (OSX, Steam) |  
 v1.08 | 16 | 1.4.1539 | 8d2e7d83f45e3f9c4c166fdc9ac18eb1 | (PS Vita) |  
 v1.08 | 16 | 1.4.1539 | 21b4c0e0f8f53dc6515e0b4673b14031 | (PS4) |  
-v1.08 | 16 | 1.4.1539 | ff4f10d0434b332f46e1f35a900ec862 | (Collector's Edition/Windows 10 store edition) |  
+v1.08 | 16 | 1.4.1539 | ff4f10d0434b332f46e1f35a900ec862 | (Collector's Edition/Windows 10 store edition/Humblee ) |  
 v1.08 | 16 | 1.4.1539 | Unknown | (Windows, GOG) |  
 v1.09 | 16 | 2    | 427520a97db28c87da4220abb3a334c1 | (Nintendo Switch) | **No PC version** the initial Nintendo Switch release
 v1.10 | 16 | 2  | cf8f7e3858bfbc46478cc155b78fb170 | (Nintendo Switch) | **No PC version** apparently this was just a version bump ([see discussion](https://www.reddit.com/r/Underminers/comments/9h4d6g/so_it_seems_there_are_two_version_for_nintendo/))
