@@ -81,11 +81,8 @@ TODO: test if these are actually bytecode related, or just a newer version of GM
 v13 | v14
 --- | ---
 No AGRP chunk | Contains a new AGRP chunk
-No internal room list | Internal room list
-Different values for Data.Options.Unknown1 | Data.Options.Unknown1
-Different values for Data.Options.Unknown2 | Data.Options.Unknown2
+No debugger port | Has a debugger port in GEN8
+OPTN chunk contains numerous booleans | OPTN booleans compressed into a bitflag
 Sounds lack audio IDs | Sounds have audio IDs
 The "and" and "or" opcodes are used for "&&" and "\|\|" | This is not the case
-Different font padding? | No font padding error
-
-Unknown issues regarding fonts when loading in bytecode 13, maybe a padding thing.
+Different font padding | Consistent font padding
