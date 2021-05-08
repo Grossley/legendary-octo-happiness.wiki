@@ -4,7 +4,7 @@ TODO: test if these are actually bytecode related, or just a newer version of GM
 v15 | v16
 --- | ---
 No LANG chunk | Contains a new LANG chunk
-No ROOM.GameObject.Unknown | Contains a new uint32 unknown field at the end
+No ROOM.GameObject.PreCreate | Contains a new ID reference to a Pre-Create code entry
 
 These two changes is literally all I could see. Let me know if you can find anything else.
 
