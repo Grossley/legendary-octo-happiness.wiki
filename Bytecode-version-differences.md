@@ -82,5 +82,6 @@ v13 | v14
 --- | ---
 No AGRP chunk | Contains a new AGRP chunk
 No debugger port | Has a debugger port in GEN8
-OPTN chunk contains numerous booleans | OPTN booleans compressed into a bitflag
 Different font padding | Consistent font padding
+
+It's also worth noting that some version within bytecode 13 changed the OPTN chunk drastically. Previously there were numerous 32-bit booleans for options, and these became a single 64-bit bitflag.
