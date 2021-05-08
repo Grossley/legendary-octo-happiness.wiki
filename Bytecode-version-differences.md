@@ -83,6 +83,4 @@ v13 | v14
 No AGRP chunk | Contains a new AGRP chunk
 No debugger port | Has a debugger port in GEN8
 OPTN chunk contains numerous booleans | OPTN booleans compressed into a bitflag
-Sounds lack audio IDs | Sounds have audio IDs
-The "and" and "or" opcodes are used for "&&" and "\|\|" | This is not the case
 Different font padding | Consistent font padding
