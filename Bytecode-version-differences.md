@@ -17,7 +17,7 @@ v14 | v15
 No code local information | The end of the FUNC chunk has code locals
 VARI chunk does not have initial 3 integers, variables do not have InstanceType or ID | VARI chunk has initial 3 integers (InstanceVarCount, InstanceVarCountAgain, MaxLocalVarCount), variables have InstanceType and ID
 FUNC chunk is only an array with NO length, containing function information | FUNC chunk has an array WITH length, containing function information, followed by an array (with length) containing code local information
-Each code entry has a string pointer to its name, followed by int32 length, immediately followed by the bytecode (using length) | Each code entry has a string pointer to its name, followed by int32 length, followed by int32 code local count, followed by int32 bytecode relative address, followed by another (unknown?) int32
+Each code entry has a string pointer to its name, followed by int32 length, immediately followed by the bytecode (using length) | Each code entry has a string pointer to its name, followed by int32 length, followed by int32 code local count, followed by int32 bytecode relative address, followed by int32 offset within the bytecode
 
 Additionally, from bytecode 14 to 15, the entire instruction set was changed.
 Here's a list of the basic operation opcode changes, with their patterns
