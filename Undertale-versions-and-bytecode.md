@@ -33,18 +33,20 @@ v1.08 | 16 | 1.4.1539 | 8d2e7d83f45e3f9c4c166fdc9ac18eb1 | (PS Vita) |
 v1.08 | 16 | 1.4.1539 | 21b4c0e0f8f53dc6515e0b4673b14031 | (PS4) |  
 v1.08 | 16 | 1.4.1539 | ff4f10d0434b332f46e1f35a900ec862 | (Collector's Edition/Windows 10 store edition/Humble Bundle/Xbox Game Pass [not the Xbox One version]) |  
 v1.08 | 16 | 1.4.1539 | Unknown | (Windows, GOG) |  
+v1.08 | 16 | 1.4.1539 | a6036317aa1d668bdd9ec3669e6c266c | (Linux, Humble Bundle) |
+v1.08 | 16 | 1.4.1804 | dc0f9737c6bbc22902792c3c7e6dcadd | (Mac, Humble Bundle) |
+v1.08 | 16 | 1.4.1804 | b4abe58dddb699ab81717e8e21254a38 | (Mac, Steam) |
+v1.08 | 16 | 1.4.1804 | fc049850856dea4ef1427bbf5653fc47 | (Mac, Steam) |
 v1.09 | 16 | 2    | 427520a97db28c87da4220abb3a334c1 | (Nintendo Switch) | **No PC version** the initial Nintendo Switch release
 v1.10 | 16 | 2  | cf8f7e3858bfbc46478cc155b78fb170 | (Nintendo Switch) | **No PC version** apparently this was just a version bump ([see discussion](https://www.reddit.com/r/Underminers/comments/9h4d6g/so_it_seems_there_are_two_version_for_nintendo/))
 v1.11 | 16 | 2  | 113ef42e8cb91e5faf780c426679ec3a | (Nintendo Switch) | **No PC version *(yet?)*** this was the recent patch to fix the save files getting removed bug on Switch ([see discussion](https://www.reddit.com/r/Underminers/comments/9j2dbj/could_someone_download_the_111_to_see_if_there/))
 v1.11X | ? | 2  | Unknown | (Xbox) | **No PC version** the initial Xbox release
 v1.12X | ? | 2  | Unknown | (Xbox) | **No PC version** presumed to fix event order issues
 
-Some of the data is collected by [@krzys-h](https://github.com/krzys-h), some more was contributed by [@Mc-muffin](https://github.com/Mc-muffin): https://github.com/krzys-h/UndertaleModTool/issues/22#issuecomment-428004703
+Some of the data is collected by [@krzys-h](https://github.com/krzys-h), some more was contributed by [@Mc-muffin](https://github.com/Mc-muffin): https://github.com/krzys-h/UndertaleModTool/issues/22#issuecomment-428004703, and various other contributors
 
 Also see the official changelog at https://undertale.com/help/
 
-If you have data on any other versions, please let we know!
-
-TODO: Check if Steam and non-Steam versions are the same
+If you have data on any other versions, please let us know!
 
 TODO: The version number for 1.4.1539 seems wrong - there is no such version, and if it was, it would be a downgrade, but that's what the data file says
