@@ -16,9 +16,7 @@ So far all versions on GMS 2.3+
 
 Deltarune version | MD5 checksum of data.win | Release date | Other notes
 --- | --- | :---: | ---
-1.001 | 02487729e4310ef47e1f973191bd2197 (Windows, Steam)<br>bc43407bb4b1b788807e77d70660a070 (OSX, Steam)<br>TODO: itch.io(\*) | 17 September 2021 – 23:57:25 UTC | First release (2.5 minutes before the countdown ended! D:)
-1.002 | 6af30b17d46f662653f95b0ebb92ea15 (Windows, Steam)<br>**No OSX, Steam version released**<br>TODO: itch.io(\*) | 18 September 2021 – 01:26:04 UTC | ...? unknown?
+? | 02487729e4310ef47e1f973191bd2197 (Windows, Steam)<br>bc43407bb4b1b788807e77d70660a070 (OSX, Steam)<br>0006c38152ba4a0da9fcca608e85c17f (Windows, itch.io)<br>94f1752368f59b2f6e6df400c294fd94 (OSX, itch.io) | 17 September 2021 – 23:57:25 UTC | First release (2.5 minutes before the countdown ended! D:)
+? | 6af30b17d46f662653f95b0ebb92ea15 (Windows, Steam)<br>**No OSX, Steam version released**<br>**itch.io status unknown** | 18 September 2021 – 01:26:04 UTC | ...? unknown?
 1.003 | d70f06a6e48fb64d1b6bbe3987c45463 (Windows, Steam)<br>1b6c94b226c30c410171810c0612539b (OSX, Steam)<br>e960a2e2ca6bdf735af57fcfdffe4759 (Windows, itch.io)<br>11f9b7691ef47be1011c19ac3378c593 (OSX, itch.io) | 18 September 2021 – 04:05:18 UTC | [fixed controller crashes](https://twitter.com/UnderTale/status/1439078253642194948)
 1.004 | 607ece60852f6483a9484b23d6eb0cc6 (Windows, Steam)<br>46ecf6b3df905dd0c065ca12c5f03952 (OSX, Steam)<br>61db0705d769b07e46830c35de1d0791 (Windows, itch.io)<br>3aaa72032c985707a5a338e38182f5c4 (OSX, itch.io) | 19 September 2021 – 09:49:20 UTC | [bugfixes, changelog here](https://twitter.com/UnderTale/status/1439530770565980162)
-
-(\*) I have no idea if it's even possible to get old versions on itch.io, if you have one downloaded let me know or just add it here ~krzys_h
