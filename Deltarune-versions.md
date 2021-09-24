@@ -16,7 +16,9 @@ So far all versions on GMS 2.3+
 
 Deltarune version | MD5 checksum of data.win | Release date | Other notes
 --- | --- | :---: | ---
-Deltarune Switch Version (1.03a) (No earlier version available) | 6efd230c6495038d7428faf7fd1f7f9c | GMT: Monday, September 13, 2021 2:38:00 AM (internal timestamp) <br> 23 September 2021 – 4 PM PST (public release date) | This build actually predates the 1.0 version on PC by about a week, making it the earliest known version of Deltarune Chapter 2 available.
+Deltarune Switch Version (1.03) (No earlier version available) | 6efd230c6495038d7428faf7fd1f7f9c | GMT: Monday, September 13, 2021 2:38:00 AM (internal timestamp) <br> 23 September 2021 – 4 PM PST (public release date) | This build actually predates the 1.0 version on PC by about a week, making it the earliest known version of Deltarune Chapter 2 available.
+Deltarune Switch Version (1.03a) | UNKNOWN | GMT: Monday, September 20, 2021 6:42:42 AM (internal timestamp) <br> Sometime between 09/23/2021 and GMT: Friday, September 24, 2021 5:56:44 PM
+| NaN
 1.0 | 02487729e4310ef47e1f973191bd2197 (Windows, Steam)<br>bc43407bb4b1b788807e77d70660a070 (OSX, Steam)<br>0006c38152ba4a0da9fcca608e85c17f (Windows, itch.io)<br>94f1752368f59b2f6e6df400c294fd94 (OSX, itch.io) | 17 September 2021 – 23:57:25 UTC | First release (2.5 minutes before the countdown ended! D:)
 1.002 | 6af30b17d46f662653f95b0ebb92ea15 (Windows, Steam)<br>**No OSX, Steam version released**<br>7058f2db0b3ba3bc32d02b4a20f3e3e0 (Windows, itch.io)<br>**MISSING** (OSX, itch.io) | 18 September 2021 – 01:26:04 UTC | ...? unknown?
 1.003 | d70f06a6e48fb64d1b6bbe3987c45463 (Windows, Steam)<br>1b6c94b226c30c410171810c0612539b (OSX, Steam)<br>e960a2e2ca6bdf735af57fcfdffe4759 (Windows, itch.io)<br>11f9b7691ef47be1011c19ac3378c593 (OSX, itch.io) | 18 September 2021 – 04:05:18 UTC | [fixed controller crashes](https://twitter.com/UnderTale/status/1439078253642194948)
