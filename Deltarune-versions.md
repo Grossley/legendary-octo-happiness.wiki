@@ -12,15 +12,201 @@ v1.02 | 17 | cf6517bfa3b7b7e96c21b6c1a41f8415 (Switch) | 2019-04-19 | [changelog
 v1.02a<br>(displays v1.02) | 17 | 5c8f4533f6e0629d45766830f5f5ca72 (Switch) | 2019-05-06 | no changes
 
 # Chapter 1&2
-So far all versions on GMS 2.3+
-
-Deltarune version | MD5 checksum of data.win | Release date | Other notes
---- | --- | :---: | ---
-Deltarune Switch Version (1.03) (No earlier version available) | 6efd230c6495038d7428faf7fd1f7f9c | GMT: Monday, September 13, 2021 2:38:00 AM (internal timestamp) <br> 23 September 2021 – 4 PM PST (public release date) | This build actually predates the 1.0 version on PC by about a week, making it the earliest known version of Deltarune Chapter 2 available.
-Deltarune Switch Version (1.03a) | 4e8bb76876e7b271234f4905ddc83c32 | GMT: Monday, September 20, 2021 6:42:42 AM (internal timestamp) <br> Sometime between 09/23/2021 and GMT: Friday, September 24, 2021 5:56:44 PM | NaN
-1.0 | 02487729e4310ef47e1f973191bd2197 (Windows, Steam)<br>bc43407bb4b1b788807e77d70660a070 (OSX, Steam)<br>0006c38152ba4a0da9fcca608e85c17f (Windows, itch.io)<br>94f1752368f59b2f6e6df400c294fd94 (OSX, itch.io) | 17 September 2021 – 23:57:25 UTC | First release (2.5 minutes before the countdown ended! D:)
-1.002 | 6af30b17d46f662653f95b0ebb92ea15 (Windows, Steam)<br>**No OSX, Steam version released**<br>7058f2db0b3ba3bc32d02b4a20f3e3e0 (Windows, itch.io)<br>**MISSING** (OSX, itch.io) | 18 September 2021 – 01:26:04 UTC | ...? unknown?
-1.003 | d70f06a6e48fb64d1b6bbe3987c45463 (Windows, Steam)<br>1b6c94b226c30c410171810c0612539b (OSX, Steam)<br>e960a2e2ca6bdf735af57fcfdffe4759 (Windows, itch.io)<br>11f9b7691ef47be1011c19ac3378c593 (OSX, itch.io) | 18 September 2021 – 04:05:18 UTC | [fixed controller crashes](https://twitter.com/UnderTale/status/1439078253642194948)
-1.004 | 607ece60852f6483a9484b23d6eb0cc6 (Windows, Steam)<br>46ecf6b3df905dd0c065ca12c5f03952 (OSX, Steam)<br>61db0705d769b07e46830c35de1d0791 (Windows, itch.io)<br>3aaa72032c985707a5a338e38182f5c4 (OSX, itch.io) | 19 September 2021 – 09:49:20 UTC | [changelog](https://twitter.com/UnderTale/status/1439530770565980162)
-1.0.5<br>(yes really,<br>they changed the numbering) | 2c12f7b791e5d03fa7f8cfca15e6fa2c (Windows, Steam)<br>dcfca841f5e861f4bcb70a76d53dfcd2 (OSX, Steam)<br>c68ead9d00808f1782f005ef9c43d3aa (Windows, itch.io)<br>905214d12c4046f8078bfae15fe86331 (OSX, itch.io) | 21 September 2021 – 09:15:57 UTC | [changelog](https://twitter.com/UnderTale/status/1440247960084758536)
-1.06<br>(they changed it back) | 18cb6a021db99bdddd484d3001609c68 (Windows, Steam)<br>UNKNOWN (OSX, Steam)<br>3ab3fd350d72d7a1c8e4f63230fd8c41 (Windows, itch.io)<br>2397bdd35d2e43a18d56f4512d02e5ce (OSX, itch.io) | UNKNOWN | UNKNOWN
+So far all versions on GMS 2.3+. All times listed are UTC.
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>MD5 of data.win/ios</th>
+<th>Build timestamp</th>
+<th>Release date</th>
+<th>Notes </th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.03 (Switch)</td>
+<td><code>6efd230c6495038d7428faf7fd1f7f9c</code></td>
+<td>2021-09-13 02:38:00</td>
+<td>2021-09-23 23:00:00</td>
+<td>predates PC 1.00 by a few days</td>
+</tr>
+<tr>
+<td>1.00 (Win, itch.io)</td>
+<td><code>0006c38152ba4a0da9fcca608e85c17f</code></td>
+<td>2021-09-17 06:41:04</td>
+<td>2021-09-17</td>
+<td rowspan=4>initial PC release</td>
+</tr>
+<tr>
+<td>1.00 (OSX, itch.io)</td>
+<td><code>94f1752368f59b2f6e6df400c294fd94</code></td>
+<td>2021-09-17 06:57:56</td>
+<td>2021-09-17</td>
+</tr>
+<tr>
+<td>1.00 (Win, Steam)</td>
+<td><code>02487729e4310ef47e1f973191bd2197</code></td>
+<td>2021-09-17 08:10:19</td>
+<td>2021-09-17 23:57:25</td>
+</tr>
+<tr>
+<td>1.00 (OSX, Steam)</td>
+<td><code>bc43407bb4b1b788807e77d70660a070</code></td>
+<td>2021-09-17 08:44:04</td>
+<td>2021-09-17 23:57:25</td>
+</tr>
+<tr>
+<td>1.001 (Win, itch.io)</td>
+<td>???</td>
+<td>???</td>
+<td>2021-09-18</td>
+<td>missing</td>
+</tr>
+<tr>
+<td>1.002 (Win, Steam)</td>
+<td><code>6af30b17d46f662653f95b0ebb92ea15</code></td>
+<td>2021-09-18 01:14:56</td>
+<td>2021-09-18 01:26:05</td>
+<td rowspan=2></td>
+</tr>
+<tr>
+<td>1.002 (Win, itch.io)</td>
+<td><code>7058f2db0b3ba3bc32d02b4a20f3e3e0</code></td>
+<td>2021-09-18 01:25:54</td>
+<td>2021-09-18</td>
+</tr>
+<tr>
+<td>1.003 (Win, Steam)</td>
+<td><code>d70f06a6e48fb64d1b6bbe3987c45463</code></td>
+<td>2021-09-18 03:36:00</td>
+<td>2021-09-18 04:05:18</td>
+<td rowspan=4><a href="https://twitter.com/UnderTale/status/1439078253642194948">changelog</a></td>
+</tr>
+<tr>
+<td>1.003 (Win, itch.io)</td>
+<td><code>e960a2e2ca6bdf735af57fcfdffe4759</code></td>
+<td>2021-09-18 03:37:52</td>
+<td>2021-09-18 04:01:14</td>
+</tr>
+<tr>
+<td>1.003 (OSX, Steam)</td>
+<td><code>1b6c94b226c30c410171810c0612539b</code></td>
+<td>2021-09-18 03:47:28</td>
+<td>2021-09-18 04:05:18</td>
+</tr>
+<tr>
+<td>1.003 (OSX, itch.io)</td>
+<td><code>11f9b7691ef47be1011c19ac3378c593</code></td>
+<td>2021-09-18 03:51:48</td>
+<td>2021-09-18 04:01:43</td>
+</tr>
+<tr>
+<td>1.004 (Win, Steam)</td>
+<td><code>607ece60852f6483a9484b23d6eb0cc6</code></td>
+<td>2021-09-19 09:18:20</td>
+<td>2021-09-19 09:49:20</td>
+<td rowspan=4><a href="https://twitter.com/UnderTale/status/1439530770565980162">changelog</a></td>
+</tr>
+<tr>
+<td>1.004 (Win, itch.io)</td>
+<td><code>61db0705d769b07e46830c35de1d0791</code></td>
+<td>2021-09-19 09:20:07</td>
+<td>2021-09-19 09:53:57</td>
+</tr>
+<tr>
+<td>1.004 (OSX, Steam)</td>
+<td><code>46ecf6b3df905dd0c065ca12c5f03952</code></td>
+<td>2021-09-19 09:29:01</td>
+<td>2021-09-19 09:49:20</td>
+</tr>
+<tr>
+<td>1.004 (OSX, itch.io)</td>
+<td><code>3aaa72032c985707a5a338e38182f5c4</code></td>
+<td>2021-09-19 09:33:31</td>
+<td>2021-09-19 09:55:07</td>
+</tr>
+<tr>
+<td>1.03a (Switch)</td>
+<td><code>4e8bb76876e7b271234f4905ddc83c32</code></td>
+<td>2021-09-20 06:42:42</td>
+<td>2021-09-24</td>
+<td></td>
+</tr>
+<tr>
+<td>1.0.5 (Win, Steam)</td>
+<td><code>2c12f7b791e5d03fa7f8cfca15e6fa2c</code></td>
+<td>2021-09-21 08:36:33</td>
+<td>2021-09-21 09:15:57</td>
+<td rowspan=4><a href="https://twitter.com/UnderTale/status/1440247960084758536">changelog</a></td>
+</tr>
+<tr>
+<td>1.0.5 (Win, itch.io)</td>
+<td><code>c68ead9d00808f1782f005ef9c43d3aa</code></td>
+<td>2021-09-21 08:39:50</td>
+<td>2021-09-21 09:28:01</td>
+</tr>
+<tr>
+<td>1.0.5 (OSX, Steam)</td>
+<td><code>dcfca841f5e861f4bcb70a76d53dfcd2</code></td>
+<td>2021-09-21 08:50:45</td>
+<td>2021-09-21 09:15:57</td>
+</tr>
+<tr>
+<td>1.0.5 (OSX, itch.io)</td>
+<td><code>905214d12c4046f8078bfae15fe86331</code></td>
+<td>2021-09-21 08:56:06</td>
+<td>2021-09-21 09:28:08</td>
+</tr>
+<tr>
+<td>1.06 (Win, Steam)</td>
+<td><code>18cb6a021db99bdddd484d3001609c68</code></td>
+<td>2021-09-23 05:57:52</td>
+<td>2021-09-23 07:50:26</td>
+<td rowspan=4><a href="https://twitter.com/UnderTale/status/1440948480445349891">changelog</a></td>
+</tr>
+<tr>
+<td>1.06 (Win, itch.io)</td>
+<td><code>3ab3fd350d72d7a1c8e4f63230fd8c41</code></td>
+<td>2021-09-23 06:00:12</td>
+<td>2021-09-23 07:48:56</td>
+</tr>
+<tr>
+<td>1.06 (OSX, Steam)</td>
+<td><code>d34350d9a1e4af8ff811975189e2ed5f</code></td>
+<td>2021-09-23 06:14:57</td>
+<td>2021-09-23 07:50:26</td>
+</tr>
+<tr>
+<td>1.06 (OSX, itch.io)</td>
+<td><code>2397bdd35d2e43a18d56f4512d02e5ce</code></td>
+<td>2021-09-23 06:19:20</td>
+<td>2021-09-23 07:49:13</td>
+</tr>
+<tr>
+<td>1.07 (Win, Steam)</td>
+<td><code>98bae516d4998f0c16471bdd4bcfb8f6</code></td>
+<td>2021-09-30 05:12:21</td>
+<td>2021-09-30 11:13:36</td>
+<td rowspan=4><a href="https://twitter.com/UnderTale/status/1443537255188942849">changelog</a></td>
+</tr>
+<tr>
+<td>1.07 (Win, itch.io)</td>
+<td><code>25d9259672615c8ca10916cad92f29fb</code></td>
+<td>2021-09-30 05:14:21</td>
+<td>2021-09-30 11:07:41</td>
+</tr>
+<tr>
+<td>1.07 (OSX, Steam)</td>
+<td><code>2cfa99fc6ab6bc26d3c898edf4feaecf</code></td>
+<td>2021-09-30 07:38:52</td>
+<td>2021-09-30 11:13:36</td>
+</tr>
+<tr>
+<td>1.07 (OSX, itch.io)</td>
+<td><code>ea5a948847c10d9f21302722f8bf8a2a</code></td>
+<td>2021-09-30 07:43:11</td>
+<td>2021-09-30 11:07:47</td>
+</tr>
+</tbody>
+</table>
