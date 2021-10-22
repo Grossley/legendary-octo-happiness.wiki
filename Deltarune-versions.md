@@ -188,13 +188,19 @@ So far all versions on GMS 2.3+. All times listed are UTC.
 <td><code>98bae516d4998f0c16471bdd4bcfb8f6</code></td>
 <td>2021-09-30 05:12:21</td>
 <td>2021-09-30 11:13:36</td>
-<td rowspan=4><a href="https://twitter.com/UnderTale/status/1443537255188942849">changelog</a></td>
+<td rowspan=5><a href="https://twitter.com/UnderTale/status/1443537255188942849">changelog</a></td>
 </tr>
 <tr>
 <td>1.07 (Win, itch.io)</td>
 <td><code>25d9259672615c8ca10916cad92f29fb</code></td>
 <td>2021-09-30 05:14:21</td>
 <td>2021-09-30 11:07:41</td>
+</tr>
+<tr>
+<td>1.03b (Switch)</td>
+<td><code>0db6b4f5e62480e4e8235801361270f1</code></td>
+<td>2021-09-30 05:19:04</td>
+<td>2021-09-30</td>
 </tr>
 <tr>
 <td>1.07 (OSX, Steam)</td>
