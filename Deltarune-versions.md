@@ -214,5 +214,30 @@ So far all versions on GMS 2.3+. All times listed are UTC.
 <td>2021-09-30 07:43:11</td>
 <td>2021-09-30 11:07:47</td>
 </tr>
+<tr>
+<td>1.08 (Win, Steam)</td>
+<td><code>afa40591602758cc56f445e819023e76</code></td>
+<td>2022-02-10 03:50:46</td>
+<td>2022-02-22 09:01:21</td>
+<td rowspan=4><a href="https://web.archive.org/web/20220222122213id_/https://pbs.twimg.com/media/FMMGq7wVEAAwbq-?format=png&name=orig">changelog</a></td>
+</tr>
+<tr>
+<td>1.08 (Win, itch.io)</td>
+<td><code>b465a74b67e4ab915856330ad1149a62</code></td>
+<td>2022-02-10 03:52:54</td>
+<td>2022-02-22</td>
+</tr>
+<tr>
+<td>1.08 (OSX, Steam)</td>
+<td><code>15a18acd859b3391f65fa1a2c3fcfcac</code></td>
+<td>2022-02-10 06:06:48</td>
+<td>2022-02-22 09:01:21</td>
+</tr>
+<tr>
+<td>1.08 (OSX, itch.io)</td>
+<td><code>ae2c4fe560b2ceafe2ed640a87af575c</code></td>
+<td>2022-02-10 06:29:39</td>
+<td>2022-02-22</td>
+</tr>
 </tbody>
 </table>
