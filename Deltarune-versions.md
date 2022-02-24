@@ -240,7 +240,6 @@ So far all versions on GMS 2.3+. All times listed are UTC.
 <td>2022-02-22</td>
 </tr>
 <tr>
-<tr>
 <td>1.09 (Win, itch.io)</td>
 <td><code>616c5751ac9fc584af250f1b04474afd</code></td>
 <td>2022-02-24 03:49:49</td>
