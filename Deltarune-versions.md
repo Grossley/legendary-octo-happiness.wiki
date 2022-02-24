@@ -219,7 +219,7 @@ So far all versions on GMS 2.3+. All times listed are UTC.
 <td><code>afa40591602758cc56f445e819023e76</code></td>
 <td>2022-02-10 03:50:46</td>
 <td>2022-02-22 09:01:21</td>
-<td rowspan=4><a href="https://web.archive.org/web/20220222122213id_/https://pbs.twimg.com/media/FMMGq7wVEAAwbq-?format=png&name=orig">changelog</a></td>
+<td rowspan=4><a href="https://web.archive.org/web/20220222122213id_/https://pbs.twimg.com/media/FMMGq7wVEAAwbq-?format=png&name=orig">changelog</a>; update was reverted/pulled</td>
 </tr>
 <tr>
 <td>1.08 (Win, itch.io)</td>
@@ -238,6 +238,31 @@ So far all versions on GMS 2.3+. All times listed are UTC.
 <td><code>ae2c4fe560b2ceafe2ed640a87af575c</code></td>
 <td>2022-02-10 06:29:39</td>
 <td>2022-02-22</td>
+</tr>
+<tr>
+<tr>
+<td>1.09 (Win, itch.io)</td>
+<td><code>616c5751ac9fc584af250f1b04474afd</code></td>
+<td>2022-02-24 03:49:49</td>
+<td>2022-02-24 06:15:02</td>
+<td rowspan=4>no announcement upon release</td>
+</tr>
+<td>1.09 (Win, Steam)</td>
+<td><code>267a8abe468d824222810201f00003be</code></td>
+<td>2022-02-24 03:56:41</td>
+<td>2022-02-24 06:12:46</td>
+</tr>
+<tr>
+<td>1.09 (OSX, Steam)</td>
+<td><code>49c163fec2b96bbf4bbe3a0f64f9c9f2</code></td>
+<td>2022-02-24 04:13:51</td>
+<td>2022-02-24 06:12:46</td>
+</tr>
+<tr>
+<td>1.09 (OSX, itch.io)</td>
+<td><code>9d9da192d93ac37fbbce3d02c7215a5f</code></td>
+<td>2022-02-10 04:20:55</td>
+<td>2022-02-24 06:16:23</td>
 </tr>
 </tbody>
 </table>
