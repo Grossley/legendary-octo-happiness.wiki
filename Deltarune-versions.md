@@ -260,8 +260,32 @@ So far all versions on GMS 2.3+. All times listed are UTC.
 <tr>
 <td>1.09 (OSX, itch.io)</td>
 <td><code>9d9da192d93ac37fbbce3d02c7215a5f</code></td>
-<td>2022-02-10 04:20:55</td>
+<td>2022-02-24 04:20:55</td>
 <td>2022-02-24 06:16:23</td>
+</tr>
+<tr>
+<td>1.10 (Win, itch.io)</td>
+<td><code>5fbe01f2bc1c04f45d809ffd060ac386</code></td>
+<td>2022-02-25 05:47:29</td>
+<td>2022-02-25 06:10:58</td>
+<td rowspan=4>no announcement upon release</td>
+</tr>
+<td>1.10 (Win, Steam)</td>
+<td><code>cd77a63d7902990dbc704fe32b30700a</code></td>
+<td>2022-02-25 05:48:38</td>
+<td>2022-02-25 06:11:14</td>
+</tr>
+<tr>
+<td>1.10 (OSX, itch.io)</td>
+<td><code>5a94476db0523fe63dee276143f72d07</code></td>
+<td>2022-02-25 05:55:53</td>
+<td>2022-02-25 06:11:05</td>
+</tr>
+<tr>
+<td>1.10 (OSX, Steam)</td>
+<td><code>45a390b89857b37ec74a57d8dfe1b51e</code></td>
+<td>2022-02-25 05:58:00</td>
+<td>2022-02-25 06:11:14</td>
 </tr>
 </tbody>
 </table>
