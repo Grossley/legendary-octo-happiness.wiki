@@ -24,6 +24,7 @@ v1.05a | 16 | 1.4.1539 | 4d40626978f93b5ddca71586ad670d46 | (OSX, Steam) |
 v1.06 | 16 | 1.4.1539 | 582795ad2037d06cdc8db0c72d9360d5 | (Windows, Steam) |  
 v1.06 | 16 | 1.4.1539 | ba93da4d380b188e7397c5db46b6e508 | (Linux, Steam) |  
 v1.06 | 16 | 1.4.1539 | ae5b21eaa89f162eed788390bccfe0ca | (OSX, Steam) |  
+v1.06 | 16 | 1.4.1539 | 627da8a0368392204d2af4b5b15f4f7f | (Windows, GOG) |  
 v1.06 | 16 | 1.4.1539 | 2da79c38d342b802a142deac34124bb6 | (PS Vita) |  
 v1.07 | 16 | 1.4.1539 | cd7702660742410cfe08cf9e88376a97 | (PS Vita) | **No PC version** 
 v1.08 | 16 | 1.4.1539 | 5903fc5cb042a728d4ad8ee9e949c6eb | (Windows, Steam) |  
