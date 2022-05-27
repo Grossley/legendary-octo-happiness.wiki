@@ -5,13 +5,13 @@ Scripts can be used for a variety of things such as:
 - having an open patch format for mods
 - do other modifications to a GameMaker game
 
-TODO: this needs to be done.
+TODO: this needs to be done.  
 Currently, the API is not documented somewhere publically and is only observable via in-code documentation. 
 
 ## Examples
 In general, all of the bundled UMT scripts located under the [`Scripts` directory](https://github.com/krzys-h/UndertaleModTool/tree/master/UndertaleModTool/Scripts) can be used as examples.
 
-#### Lint and Run other Scripts
+### Lint and Run other Scripts
 ```cs
 string pathToScript = "./MyScript";
 // Only Lints the script and determines whether it's valid code
