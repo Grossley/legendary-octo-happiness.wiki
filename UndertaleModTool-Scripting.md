@@ -13,7 +13,7 @@ In general, all of the bundled UMT scripts located under the [`Scripts` director
 
 ### Lint and Run other Scripts
 ```cs
-string pathToScript = "./MyScript";
+string pathToScript = "./MyScriptFile.csx";
 // Only Lints the script and determines whether it's valid code
 bool lintSuccecssful = LintUMTScript(pathToScript);
 // Runs the script. This can be called independently from linting
