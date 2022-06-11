@@ -19,12 +19,12 @@ bool lintSuccecssful = LintUMTScript(pathToScript);
 // Runs the script. This can be called independently from linting
 bool runSuccessful = RunUMTScript(pathToScript);
 
-Console.WriteLine("Script was linted successfully: " +  lintSuccecssful);
-Console.WriteLine("Script was run successfully: " +  runSuccessful);
+ScriptMessage("Script was linted successfully: " +  lintSuccecssful);
+ScriptMessage("Script was run successfully: " +  runSuccessful);
 if (!runSuccessful)
     // ScriptErrorType and ScriptErrorMessage contain the type and message of the last encountered error. 
     // Both will be empty by default.
-    Console.WriteLine("Script error type: " + ScriptErrorType + " , script error message: " + ScriptErrorMessage);
+    ScriptMessage("Script error type: " + ScriptErrorType + " , script error message: " + ScriptErrorMessage);
 ```
 
 TODO: add more examples.
